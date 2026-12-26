@@ -1,0 +1,26 @@
+file,case,defl_mm,role
+ramp_campaign_D00_0.00mm.npz,D00_0.00mm,-0.00192,baseline
+ramp_campaign_D00_0.00mm_wDeflm0.10.npz,D00_0.00mm_wDeflm0.10,-0.10143,warm start
+ramp_campaign_D00_0.00mm_wDeflp0.10.npz,D00_0.00mm_wDeflp0.10,0.09759,warm start
+ramp_campaign_D01_1.00mm.npz,D01_1.00mm,0.99321,baseline
+ramp_campaign_D01_1.00mm_wDeflm0.10.npz,D01_1.00mm_wDeflm0.10,0.89369,warm start
+ramp_campaign_D02_2.00mm.npz,D02_2.00mm,1.98833,baseline
+ramp_campaign_D03_3.00mm.npz,D03_3.00mm,2.98345,baseline
+ramp_campaign_D04_4.00mm.npz,D04_4.00mm,3.97858,baseline
+ramp_campaign_D05_5.00mm.npz,D05_5.00mm,4.9737,baseline
+ramp_campaign_D06_6.00mm.npz,D06_6.00mm,5.96882,baseline
+ramp_campaign_D07_7.00mm.npz,D07_7.00mm,6.96395,baseline
+ramp_campaign_D08_8.00mm.npz,D08_8.00mm,7.95907,baseline
+ramp_campaign_D09_9.12mm.npz,D09_9.12mm,9.07361,baseline
+ramp_new_5.npz,orig_5mm,4.9737,original warm-start set
+ramp_new_4.9.npz,orig_4.9mm,4.874185438,original warm-start set
+ramp_new_5.1.npz,orig_5.1mm,5.073214562,original warm-start set
+ramp_new_6.npz,orig_6mm,5.96882,original warm-start set
+ramp_new_5.9.npz,orig_5.9mm,5.869305047,original warm-start set
+ramp_new_6.1.npz,orig_6.1mm,6.068334953,original warm-start set
+ramp_new_7.npz,orig_7mm,6.96395,original warm-start set
+ramp_new_6.9.npz,orig_6.9mm,6.864434674,original warm-start set
+ramp_new_7.1.npz,orig_7.1mm,7.063465326,original warm-start set
+ramp_new_8.npz,orig_8mm,7.95907,original warm-start set
+ramp_new_7.9.npz,orig_7.9mm,7.859554319,original warm-start set
+ramp_new_8.1.npz,orig_8.1mm,8.058585681,original warm-start set
